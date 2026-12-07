@@ -22,7 +22,7 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
-- [Stop Retyping Invoices: AI Workflows for Your Business](https://ricardodantas.me/posts/ai-workflows-for-your-business/)
+- [AI Workflows for Your Business](https://ricardodantas.me/posts/ai-workflows-for-your-business/)
 - [Launching Roadquiz: Driving Theory Practice for Italy and Sweden](https://ricardodantas.me/posts/launching-roadquiz/)
 - [Launching Loam: Markdown Notes You Can Write Together](https://ricardodantas.me/posts/launching-loam/)
 - [skills: Composable AI Agent Skills for Real Engineering Work](https://ricardodantas.me/posts/launching-skills/)
